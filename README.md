@@ -1,77 +1,55 @@
-## Project Title: Note Taker App
+# Note Taker
 
+This Express application lets you write, save and delete notes. It keeps the notes in a JSON file on the server.
 
-  ## Description:
-  The application allows users to write down notes for anything such as chores or appoitments or anything one could think of that requires reminding. Users can make and store as many notes as they can. With the opition to delete made notes, you can make and delete as many as you want. Forget what you were suppose to do, this Note Taking app is the application for you.
+> **Context:** I made this project in 2021 as homework for the Columbia Engineering Full Stack Web Development Boot Camp (Unit 11). The boot camp supplied the assignment and some starter code. I do not maintain this project. For my current work, see [pgpguru.github.io](https://pgpguru.github.io/).
 
+![Note Taker demo](screenshots/Demo_(Note-Take).gif)
 
-  ## Table of Contents
-  * [Installation](#installation)
-  * [Usage](#usage)
-  * [Contributors](#contributors)
-  * [License](#license)
-  * [Tests](#tests)
-  * [Questions](#questions)
-  
+## Functions
 
-  ## Installation
-  -- What technologies did the application require in order to run smoothly and effectively?--
+- Shows a list of saved notes.
+- Saves a new note with a title and text.
+- Deletes a note.
 
-  The technology used in this application include Javascript, CSS, HTML, Node, Express and various other npm packages.
+## API
 
+| Route | Function |
+| --- | --- |
+| `GET /api/notes` | Returns all notes |
+| `POST /api/notes` | Saves a note and gives it an ID |
+| `DELETE /api/notes/:id` | Deletes the note with that ID |
 
-  ## Usage
-  -- What is the application used for? --
+## Technology
 
-  This application does not have a dedicated group of individuals. Instead anyone can use this application. Not can web developers can used the application to record different notes or patches to make, other people individuals can use this as a way to sort ideas or keep track of any type of appointments or notes they want to make for themselves. The application will be able to record new notes and display them on the left column of the application where they can be accessed if needed. These notes can also be deleted when the delete button is pressed. Overall, a useful application for the busy everyday worker.
+| Part | Technology |
+| --- | --- |
+| Server | Node.js, Express |
+| Storage | JSON file (`db/db.json`) |
+| Page | HTML, CSS, JavaScript |
 
-## Deployed Link
+## Install
 
-https://pgpguru.github.io/fictional-fiesta/
+1. Install [Node.js](https://nodejs.org/) 16. This project uses packages from 2021. Later Node.js versions can show errors.
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/pgpguru/verbose-octo-computing-machine.git
+   ```
+3. Go to the project folder:
+   ```bash
+   cd verbose-octo-computing-machine
+   ```
+4. Install the dependencies:
+   ```bash
+   npm install
+   ```
 
+## Start the application
 
-  ## License
-  -- Are there any license the application has? --
+1. Start the server:
+   ```bash
+   npm start
+   ```
+2. Open [http://localhost:3001](http://localhost:3001) in a web browser.
 
-  This Application is covered by the MIT license.
-
-  [License Information](https://opensource.org/licenses/MIT)
-
-  ![badge](https://img.shields.io/static/v1?label=License&message=MIT&color=success)
-
-
-
-  ## Tests
-  -- How can we test the application --
-
-  This application can be tested through visual code studios. 
-    -Before the file can be ran, make sure that Node and Express is installed. These can be installed by running 'npm install' or 'npm i' in the command line. 
-    -Once both are installed, run the application by running the server.js file in node in the command line in VS through 'node server.js'
-    -A link will generate which should take your to a application running on github
-
-
-
-
-  ## Demonstration
-  -- Simple Demonstration --
-  ![Simple Demo](./screenshots/Demo_(Note-Take).gif)
-
-
-
-  ## Screenshots/Pictures
-  -- Basic Code for application --
-  ![Basic Code](./screenshots/screenshot1.jpg)
-
-
-  -- Application Running in Browser --
-  ![Application Running on Browser](./screenshots/screenshot2.jpg)
-
-
-  -- Final Application --
-  ![Final Application](./screenshots/screenshot3.jpg)
-
-
-
-  ## Live Links
-
-  https://pgpguru.github.io/verbose-octo-computing-machine/
+There is no live demo. GitHub Pages cannot run an Express server.
